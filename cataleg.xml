@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE cataleg SYSTEM "cataleg.dtd">
+<cataleg>
+    <llista_actors>
+        <actor id="actor1">
+            <nom>dustin piccon</nom>
+            <edat>18</edat>
+        </actor>
+        <actor id="actor2">
+            <nom>andrea lobato</nom>
+            <edat>21</edat>
+        </actor>
+        <actor id="actor3">
+            <nom>andrey</nom>
+        </actor>
+    </llista_actors>
+    <llista_pelicules>
+        <pelicula id="pelicula1">
+            <titol idioma="catala">BElZEBU</titol>
+            <director>Angel Diabolico</director>
+            <any>2024</any>
+            <actors> 
+                <actor_ref ref="actor1"/>
+            </actors>
+        </pelicula>
+        <pelicula id="pelicula2">
+            <titol idioma="castellano">EL CORAZON DEMONIACO</titol>
+            <director>San judas Iscariote</director>
+            <any>2023</any>
+            <actors>
+                <actor_ref ref="actor2"/>
+                <actor_ref ref="actor3"/>
+            </actors>
+        </pelicula>
+        <pelicula id="pelicula3">
+            <titol idioma="ingles">The last night</titol>
+            <director>Maria Antonieta</director>
+            <any>2022</any>
+            <actors>
+                <actor_ref ref="actor1"/>
+                <actor_ref ref="actor2"/>
+            </actors>
+        </pelicula>
+        </llista_pelicules>
+    <llista_recomanacions_pelicules>
+        <recomanacio ref="pelicula1"/>
+        <recomanacio ref="pelicula3"/>
+        <recomanacio ref="pelicula2"/>
+    </llista_recomanacions_pelicules>
+</cataleg>
+        
+          
+
